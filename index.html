@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>MEDICARE 180 PING</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+            rel="stylesheet" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet" />
+        <link rel="stylesheet" href="Style/style.css">
+
+    </head>
+
+    <body>
+        <div class="form-card">
+            <h1>MEDICARE 180 PING</h1>
+            <form
+                action="https://bid.callgrid.com/api/bid/cmnt6vugr03d107ih4dwiln6m?CallerId=&InboundStateCode=&InboundZipCode="
+                method="get">
+                <div class="mb-3">
+                    <label for="CallerId" class="form-label">Caller ID</label>
+                    <input type="text" class="form-control" id="CallerId"
+                        name="CallerId" value="+1" required />
+                </div>
+                <div class="mb-3">
+                    <label for="InboundStateCode" class="form-label">Inbound State Code</label>
+                    <input type="text" class="form-control" id="InboundStateCode"
+                        name="InboundStateCode"  required />
+                </div>
+                <div class="mb-3">
+                    <label for="InboundZipCode" class="form-label">Inbound Zip Code</label>
+                    <input type="text" class="form-control" id="InboundZipCode"
+                        name="InboundZipCode"  required />
+                </div>
+
+                <div class="mb-3">
+                    <label for="trackdrive_number" class="form-label">TrackDrive
+                        Number</label>
+                    <input type="text" class="form-control"
+                        id="trackdrive_number" name="trackdrive_number"
+                        value="+16416674711" readonly />
+                </div>
+
+                <div class="mb-4">
+                    <label for="traffic_source_id" class="form-label">Traffic
+                        Source ID</label>
+                    <input type="text" class="form-control"
+                        id="traffic_source_id" name="traffic_source_id"
+                        value="1000" readonly />
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit
+                    Ping</button>
+            </form>
+        </div>
+    </body>
+</html>
